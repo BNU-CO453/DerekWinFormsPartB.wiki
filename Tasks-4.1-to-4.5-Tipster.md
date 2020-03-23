@@ -1,0 +1,1 @@
+![Tipster Image](https://github.com/BNU-CO453/DerekWinFormsPartB/blob/master/DerekWindowsFormsApp/ScreenShots/Tipster.jpg)
