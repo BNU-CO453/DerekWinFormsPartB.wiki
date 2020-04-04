@@ -1,7 +1,7 @@
 # CO453 Part B Windows Forms
 Examples of the code and the screen shots necessary to complete the example programs needed for CO453 Applications Programming, Assessment CW2 Part B
 # Marking Scheme
-| ID	| Deduction/LIMITS | Amount | Comment |
+| ID	| Deduction/LIMITS |  Amount  | Comment |
 |-------|----|----|----|
 |{Com}	|Missing class comment	| 0.5 | Summary of the class and authors name|
 |{Nam}	|Poor Method Names	| 0.5 | Should be what method does (Verb-Noun)|
