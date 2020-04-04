@@ -12,13 +12,3 @@ Examples of the code and the screen shots necessary to complete the example prog
 |MAX|	MARK	|3.0	|With no deductions|
 |MIN|	MINIMUM WORKING CODE	|1.5	|However, many deductions|
 |MIN|	MINIMUM NON-WORKING	|1.0	|A good attempt was made|
-
-# The Grouping of Tasks
-|Unit| Task Group  | Deliverable  |  Comments  |
-|:--:|----|---|---|
-| 1 Class | Tasks 1.1 to 1.3 | Welcome Form | Single Form  |
-| 1 Class | Tasks 1.4 | Data Entry Form | Single Form  |
-| 1 Class | Tasks 1.5 to 1.8 | Simple Calculator Form | Calculator, Splash and Quit Form  |
-| 1 IS |Tasks 1.9 | Calculator Test Plan | Test Plan |
-| 1 IS |Tasks 1.10 | Calculator Icons | Single Form |
-| 1 IS |Tasks 1.11 | Full Calculator | Single Form |
