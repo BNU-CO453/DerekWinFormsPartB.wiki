@@ -1,10 +1,13 @@
-# The Grouping of Tasks
-All the tasks for Unit 2 could be documented by a set of screen shots all in a single Wiki page
+# The Grouping of Tasks .NET Controls
+
 |Unit| Type | Task Group  | Deliverable  |  Comments  |
 |:--:|:--:|----|---|---|
-| 3 | Class | Tasks 2.1 to 2.2 | Game Form | Single Form  |
-| 3 | Class | Tasks 2.3 | Game Form | Single Form  |
-| 3 | Class | Tasks 2.4 to 2.5 | Game Form | Single Form  |
-| 3 | **IS** |Tasks 2.6 | Game Form | Single Form |
-| 3 | **IS** |Tasks 2.7 | Splash Form | Single Form |
-| 3 | **IS** |Tasks 2.8 | Gave Over Form | Single Form |
+| 3 | Class | Tasks 3.1 | Currency Form | Single Form  |
+| 3 | Class | Tasks 3.2 | Pizza Order Form | Single Form  |
+| 3 | Class | Tasks 3.3 to 3.4 | Posh Nosh Form | Two Forms  |
+| 3 | Class | Tasks 3.5 to 3.6 | Monkey Bash Form | Two Forms  |
+| 3 | Class | Tasks 3.7 to 3.10 | Word Pad Form | Single Forms  |
+| 3 | **IS** |Tasks 3.11 | Hit Target | Single Form |
+| 3 | **IS** |Tasks 3.12 | More Monkeys | Single Form |
+| 3 | **IS** |Tasks 3.13 | Word Pad Form | Single Form |
+| 3 | **IS** |Tasks 3.14 | Choose Picture Form | Single Form |
