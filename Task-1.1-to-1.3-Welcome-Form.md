@@ -4,4 +4,4 @@
 ## Best Computer Button
 ![Task 1.3](https://github.com/BNU-CO453/DerekWinFormsPartB/blob/master/DerekWindowsFormsApp/ScreenShots/T13_1.jpg)
 ## Best Software Button
-[Task 1.3 2](https://github.com/BNU-CO453/DerekWinFormsPartB/blob/master/DerekWindowsFormsApp/ScreenShots/T13_2.jpg)
+![Task 1.3 2](https://github.com/BNU-CO453/DerekWinFormsPartB/blob/master/DerekWindowsFormsApp/ScreenShots/T13_2.jpg)
