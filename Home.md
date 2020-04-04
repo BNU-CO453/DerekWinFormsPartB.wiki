@@ -10,5 +10,5 @@ Examples of the code and the screen shots necessary to complete the example prog
 |{Err}	|Execution Errors	|-0.5 –2.0	|Depending on degree of functionality missing |
 |{Inc}	|Incomplete Code	|-0.5 –2.0	|Depending on proportion missing |
 |MAX|	MARK	|3.0	|With no deductions|
-|MIN|	MINIMUM WORKING CODE	|1.5	|However, many deductions|
-|MIN|	MINIMUM NON-WORKING	|1.0	|A good attempt was made|
+|MIN|	WORKING CODE	|1.5	|However, many deductions|
+|MIN|	NON-WORKING CODE |1.0	|A good attempt was made|
